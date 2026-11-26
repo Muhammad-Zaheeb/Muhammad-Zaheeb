@@ -16,7 +16,7 @@ My foundation is C++ and data structures. On top of that I build full-stack web 
 
 [![The accretion disk, lensed over and under the black hole](https://raw.githubusercontent.com/Muhammad-Zaheeb/event-horizon/main/docs/hero.jpg)](https://muhammad-zaheeb.github.io/event-horizon/)
 
-A real-time black hole you can fly around, rendered with general relativity in your browser. Every pixel traces a ray of light backwards through the curved spacetime of a Schwarzschild black hole, live on the GPU with WebGL2, so the lensing, photon ring, Doppler beaming and gravitational redshift come out of the physics. The rendered shadow measures within **0.06%** of the exact general-relativity prediction.
+A real-time black hole you can fly around, rendered with general relativity in your browser. Every pixel traces a ray of light backwards through the curved spacetime of a Schwarzschild black hole, live on the GPU with WebGL2, so the lensing, photon ring, Doppler beaming and gravitational redshift come out of the physics. The size of the black hole's shadow follows directly from the physics rather than being drawn in.
 
 **Stack:** WebGL2 · GLSL · JavaScript · a single `index.html` with zero dependencies
 
