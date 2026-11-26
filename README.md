@@ -12,6 +12,18 @@ My foundation is C++ and data structures. On top of that I build full-stack web 
 
 ## 🚀 Featured Projects
 
+### [Event Horizon](https://github.com/Muhammad-Zaheeb/event-horizon): Real-Time Black Hole Renderer
+
+[![The accretion disk, lensed over and under the black hole](https://raw.githubusercontent.com/Muhammad-Zaheeb/event-horizon/main/docs/hero.jpg)](https://muhammad-zaheeb.github.io/event-horizon/)
+
+A real-time black hole you can fly around, rendered with general relativity in your browser. Every pixel traces a ray of light backwards through the curved spacetime of a Schwarzschild black hole, live on the GPU with WebGL2, so the lensing, photon ring, Doppler beaming and gravitational redshift come out of the physics. The rendered shadow measures within **0.06%** of the exact general-relativity prediction.
+
+**Stack:** WebGL2 · GLSL · JavaScript · a single `index.html` with zero dependencies
+
+**🌐 Live demo:** [muhammad-zaheeb.github.io/event-horizon](https://muhammad-zaheeb.github.io/event-horizon/) · **Code:** [github.com/Muhammad-Zaheeb/event-horizon](https://github.com/Muhammad-Zaheeb/event-horizon)
+
+---
+
 ### [NovaChat](https://github.com/Muhammad-Zaheeb/NovaChat): Real-Time Messaging App
 
 [![CI](https://github.com/Muhammad-Zaheeb/NovaChat/actions/workflows/ci.yml/badge.svg)](https://github.com/Muhammad-Zaheeb/NovaChat/actions/workflows/ci.yml)
@@ -72,6 +84,24 @@ A full-stack task manager for students, with JWT auth, task priorities, due date
 **Live:** [App](https://campusflow-frontend-blond.vercel.app) · [API](https://campusflow-uoi7.onrender.com) · **Code:** [Frontend](https://github.com/Muhammad-Zaheeb/campusflow-frontend) · [Backend](https://github.com/Muhammad-Zaheeb/campusflow)
 
 > The API runs on Render's free tier, so the first request after a while can take ~30–60s to wake up.
+
+---
+
+### [Gali Nau](https://github.com/Muhammad-Zaheeb/cafe-demo): Café Website Concept Demo
+A single-page website for a **fictional** neighbourhood café (not a real business), showing the kind of site a small café would buy: an illustrated street you can poke, a menu you build an order from, a chai you mix yourself, and an order that goes out on WhatsApp.
+
+**Stack:** Astro · Tailwind CSS · TypeScript · inline SVG illustration
+
+**Live:** [gali-nau.vercel.app](https://gali-nau.vercel.app) · **Code:** [github.com/Muhammad-Zaheeb/cafe-demo](https://github.com/Muhammad-Zaheeb/cafe-demo)
+
+---
+
+### [Linked List Text Editor](https://github.com/Muhammad-Zaheeb/linked-list-text-editor): Terminal Editor in C++
+A small terminal text editor where the document is a doubly linked list of lines, and each line is a doubly linked list of characters. Move the cursor, insert text, backspace (including joining lines), split a line with Enter and save to a file.
+
+**Stack:** C++17 · Data Structures (doubly linked lists)
+
+**Code:** [github.com/Muhammad-Zaheeb/linked-list-text-editor](https://github.com/Muhammad-Zaheeb/linked-list-text-editor)
 
 ---
 
