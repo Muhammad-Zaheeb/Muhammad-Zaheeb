@@ -3,10 +3,11 @@
 **Software developer and BSCS student at FAST-NUCES (graduating 2028).**
 My foundation is C++ and data structures. On top of that I build full-stack web apps end to end, then test, containerize and deploy them so people can actually use them. I'm not tied to one stack and pick up whatever a project needs.
 
-- 🎓 3rd year BSCS at FAST-NUCES, Pakistan, with consistently strong grades in C++ courses
-- 🚀 Just shipped **NovaChat**, a real-time chat app with friends, group chats, media sharing and voice messages, live and deployed
+- 🌐 Portfolio: **[muhammad-zaheeb.github.io](https://muhammad-zaheeb.github.io)**
+- 🎓 BSCS at FAST-NUCES, Pakistan
+- 📄 Co-author of a working paper on how 107 students check AI-written code ([summary](https://muhammad-zaheeb.github.io/#research), not yet submitted)
 - 💼 Open to **internships, junior roles and freelance projects**
-- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/zaheeb-qureshi-22814b190/) · [zaheeb.qureshi@gmail.com](mailto:zaheeb.qureshi@gmail.com)
+- 📫 [LinkedIn](https://www.linkedin.com/in/zaheeb-qureshi-22814b190/) · [zaheeb.qureshi@gmail.com](mailto:zaheeb.qureshi@gmail.com)
 
 ---
 
@@ -16,7 +17,7 @@ My foundation is C++ and data structures. On top of that I build full-stack web 
 
 [![The accretion disk, lensed over and under the black hole](https://raw.githubusercontent.com/Muhammad-Zaheeb/event-horizon/main/docs/hero.jpg)](https://muhammad-zaheeb.github.io/event-horizon/)
 
-A real-time black hole you can fly around, rendered with general relativity in your browser. Every pixel traces a ray of light backwards through the curved spacetime of a Schwarzschild black hole, live on the GPU with WebGL2, so the lensing, photon ring, Doppler beaming and gravitational redshift come out of the physics. The size of the black hole's shadow follows directly from the physics rather than being drawn in.
+A real-time black hole you can fly around, rendered with general relativity in your browser. Every pixel traces a ray of light backwards through the curved spacetime of a Schwarzschild black hole, live on the GPU with WebGL2, so the lensing, photon ring, Doppler beaming and gravitational redshift come out of the physics. The idea and direction are mine. The code was written by Claude, as the project credits.
 
 **Stack:** WebGL2 · GLSL · JavaScript · a single `index.html` with zero dependencies
 
@@ -32,45 +33,11 @@ A full-featured messaging app: one-to-one and group chats delivered live over We
 
 **🌐 Live demo:** [novachat-v022.onrender.com](https://novachat-v022.onrender.com) *(free hosting: the first visit after idle takes about a minute to wake up)* · **Code:** [github.com/Muhammad-Zaheeb/NovaChat](https://github.com/Muhammad-Zaheeb/NovaChat)
 
-**Messaging**
-- Real-time 1:1 and group chats over a single WebSocket per tab, with automatic reconnect and resync
-- Typing indicators, read receipts ("Seen" / "Seen by N") and online presence with last seen
-- Replies with quotes, editing (15-minute window), deleting and emoji reactions
-- In-conversation search, unread counts and a "New messages" divider
-- Optimistic sending with retry
-
-**Media**
-- Photo, video and file sharing with drag-and-drop, paste, upload progress and a full-screen viewer
-- Voice messages with recording, preview and a waveform player
-- Profile pictures with a crop step
-
-**People**
-- Friend requests: you can only message, or add to a group, people who accepted
-- Group admins can add and remove members, and members can leave
-- Search by display name or username, with mutual friends to tell people apart
-
-**Accounts & security**
-- Email verification and password reset with 6-digit codes (expiry, attempt limits, resend limits)
-- Password reset signs out every existing session (token versioning)
-- Per-IP and per-email rate limiting on auth endpoints
-- Cookie-based JWT sessions that stay in sync across tabs
-- Uploads verified by real file type, photo location data (EXIF) stripped, downloads restricted to chat members
-- Security headers in production (CSP forbidding inline scripts, HSTS and more)
-- Refuses to start in production with a weak secret key, insecure cookies or local file storage
-
-**Experience**
-- Light, dark and system themes; layouts for phone and desktop
-- Ctrl/⌘ + K quick switcher and keyboard shortcuts
-- Browser notifications with sound, and per-conversation mute
-
-**Engineering**
-- ~90 backend tests (pytest, run against a real PostgreSQL database), ESLint, and **GitHub Actions CI** on every push
-- Async SQLAlchemy 2.0 with Alembic migrations that run automatically on deploy
-- Dockerfile and a Render blueprint; the API and the built frontend are served from one origin
-- **Daily automated database backups** to a private bucket (keeps the newest 14) with documented restore steps
-- Hourly cleanup of abandoned uploads and orphaned storage objects
-- Optional Sentry error tracking with personal data scrubbed
-- Documented WebSocket protocol, REST API and a step-by-step free deployment guide
+- Typing indicators, read receipts, replies, editing, reactions and search inside a conversation
+- Automatic reconnect and resync over a single WebSocket per tab, with optimistic sending and retry
+- Email verification, rate-limited auth, cookie-based JWT sessions, and uploads checked by their real file type
+- 94 backend tests run against a real PostgreSQL database on every push, with GitHub Actions
+- Alembic migrations on deploy, daily database backups and documented restore steps
 
 **Stack:** React · TypeScript · Vite · Tailwind CSS · Zustand · FastAPI · SQLAlchemy 2.0 (async) · Alembic · PostgreSQL (Neon) · WebSockets · S3-compatible storage (Supabase) · Brevo email · Docker · Render · GitHub Actions
 
@@ -96,6 +63,15 @@ A single-page website for a **fictional** neighbourhood café (not a real busine
 
 ---
 
+### [Portfolio](https://github.com/Muhammad-Zaheeb/muhammad-zaheeb.github.io): A Site Built Around a Black Hole
+A live black hole stays on screen for the whole page and bends my name, the project screenshots and the sky behind it. It falls back to an ordinary page without WebGL2 or JavaScript, and respects reduced motion.
+
+**Stack:** Astro · TypeScript · WebGL2 · GLSL · GitHub Actions
+
+**Live:** [muhammad-zaheeb.github.io](https://muhammad-zaheeb.github.io) · **Code:** [github.com/Muhammad-Zaheeb/muhammad-zaheeb.github.io](https://github.com/Muhammad-Zaheeb/muhammad-zaheeb.github.io)
+
+---
+
 ### [Linked List Text Editor](https://github.com/Muhammad-Zaheeb/linked-list-text-editor): Terminal Editor in C++
 A small terminal text editor where the document is a doubly linked list of lines, and each line is a doubly linked list of characters. Move the cursor, insert text, backspace (including joining lines), split a line with Enter and save to a file.
 
@@ -109,7 +85,7 @@ A small terminal text editor where the document is a doubly linked list of lines
 
 **Languages:** C++ · Python · TypeScript · JavaScript · SQL
 
-**Frontend:** React · Vite · Tailwind CSS · Zustand
+**Frontend:** React · Astro · Vite · Tailwind CSS · Zustand
 
 **Backend:** FastAPI · SQLAlchemy · Alembic · JWT auth · WebSockets
 
@@ -117,6 +93,6 @@ A small terminal text editor where the document is a doubly linked list of lines
 
 **Quality & DevOps:** pytest · ESLint · GitHub Actions CI · Docker · Sentry
 
-**Deploy:** Render · Vercel · Neon · Supabase
+**Deploy:** Render · Vercel · GitHub Pages · Neon · Supabase
 
 **CS fundamentals:** Data Structures & Algorithms · OOP (C++) · Databases
